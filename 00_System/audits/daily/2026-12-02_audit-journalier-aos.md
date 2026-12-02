@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 8617ff1
+- Commit audite : 6c6425d
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-02 05:01:00
+- Rapport genere le : 2026-12-02 21:39:51
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `8617ff1` - 2026-12-01 16:12:27 +0000 - Audit - docs(aos): add daily audit report
+- `6c6425d` - 2026-12-02 05:01:00 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `8617ff1` - 2026-12-01 16:12:27 +0000 - docs(aos): add daily audit report
+- `6c6425d` - 2026-12-02 05:01:00 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `8617ff1` - 2026-12-01 16:12:27 +0000 - Audit - docs(aos): add daily audit report
+- `6c6425d` - 2026-12-02 05:01:00 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,7 +62,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- A 00_System/audits/daily/2026-12-01_audit-journalier-aos.md
+- A 00_System/audits/daily/2026-12-02_audit-journalier-aos.md
 
 ## Fichiers modifies
 
