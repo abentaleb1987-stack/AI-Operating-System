@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 0e02741
+- Commit audite : 963b3c1
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-04 01:09:56
+- Rapport genere le : 2026-12-04 16:25:47
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `0e02741` - 2026-12-03 09:27:27 +0000 - Audit - docs(aos): add daily audit report
+- `963b3c1` - 2026-12-04 01:09:56 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `0e02741` - 2026-12-03 09:27:27 +0000 - docs(aos): add daily audit report
+- `963b3c1` - 2026-12-04 01:09:56 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `0e02741` - 2026-12-03 09:27:27 +0000 - Audit - docs(aos): add daily audit report
+- `963b3c1` - 2026-12-04 01:09:56 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,7 +62,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- A 00_System/audits/daily/2026-12-03_audit-journalier-aos.md
+- A 00_System/audits/daily/2026-12-04_audit-journalier-aos.md
 
 ## Fichiers modifies
 
