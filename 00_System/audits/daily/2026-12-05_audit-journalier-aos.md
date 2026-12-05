@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 30b2836
+- Commit audite : cc6e176
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-05 07:57:25
+- Rapport genere le : 2026-12-05 16:36:32
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `30b2836` - 2026-12-04 16:25:47 +0000 - Audit - docs(aos): add daily audit report
+- `cc6e176` - 2026-12-05 07:57:25 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `30b2836` - 2026-12-04 16:25:47 +0000 - docs(aos): add daily audit report
+- `cc6e176` - 2026-12-05 07:57:25 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `30b2836` - 2026-12-04 16:25:47 +0000 - Audit - docs(aos): add daily audit report
+- `cc6e176` - 2026-12-05 07:57:25 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,11 +62,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- Aucun element detecte.
+- A 00_System/audits/daily/2026-12-05_audit-journalier-aos.md
 
 ## Fichiers modifies
 
-- M 00_System/audits/daily/2026-12-04_audit-journalier-aos.md
+- Aucun element detecte.
 
 ## Fiches permanentes impactees
 
