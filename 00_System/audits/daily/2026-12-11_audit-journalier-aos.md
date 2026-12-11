@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 1a9c1b9
+- Commit audite : 8cafac2
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-11 00:43:30
+- Rapport genere le : 2026-12-11 15:17:26
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `1a9c1b9` - 2026-12-10 14:32:45 +0000 - Audit - docs(aos): add daily audit report
+- `8cafac2` - 2026-12-11 00:43:30 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `1a9c1b9` - 2026-12-10 14:32:45 +0000 - docs(aos): add daily audit report
+- `8cafac2` - 2026-12-11 00:43:30 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `1a9c1b9` - 2026-12-10 14:32:45 +0000 - Audit - docs(aos): add daily audit report
+- `8cafac2` - 2026-12-11 00:43:30 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,7 +62,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- A 00_System/audits/daily/2026-12-10_audit-journalier-aos.md
+- A 00_System/audits/daily/2026-12-11_audit-journalier-aos.md
 
 ## Fichiers modifies
 
