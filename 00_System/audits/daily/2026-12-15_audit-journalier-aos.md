@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 8fab590
+- Commit audite : af61b33
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-15 04:04:04
+- Rapport genere le : 2026-12-15 19:36:56
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `8fab590` - 2026-12-14 14:22:42 +0000 - Audit - docs(aos): add daily audit report
+- `af61b33` - 2026-12-15 04:04:05 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `8fab590` - 2026-12-14 14:22:42 +0000 - docs(aos): add daily audit report
+- `af61b33` - 2026-12-15 04:04:05 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `8fab590` - 2026-12-14 14:22:42 +0000 - Audit - docs(aos): add daily audit report
+- `af61b33` - 2026-12-15 04:04:05 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,7 +62,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- A 00_System/audits/daily/2026-12-14_audit-journalier-aos.md
+- A 00_System/audits/daily/2026-12-15_audit-journalier-aos.md
 
 ## Fichiers modifies
 
