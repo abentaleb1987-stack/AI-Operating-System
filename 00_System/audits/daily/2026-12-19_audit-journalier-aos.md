@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 6cb2c3d
+- Commit audite : 5bef66d
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-19 05:23:14
+- Rapport genere le : 2026-12-19 13:37:26
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,8 +25,8 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
+- `5bef66d` - 2026-12-19 05:23:15 +0000 - Audit - docs(aos): add daily audit report
 - `6cb2c3d` - 2026-12-18 14:26:30 +0000 - Audit - docs(aos): add daily audit report
-- `5686b41` - 2026-12-18 05:31:23 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -44,13 +44,13 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
+- `5bef66d` - 2026-12-19 05:23:15 +0000 - docs(aos): add daily audit report
 - `6cb2c3d` - 2026-12-18 14:26:30 +0000 - docs(aos): add daily audit report
-- `5686b41` - 2026-12-18 05:31:23 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
+- `5bef66d` - 2026-12-19 05:23:15 +0000 - Audit - docs(aos): add daily audit report
 - `6cb2c3d` - 2026-12-18 14:26:30 +0000 - Audit - docs(aos): add daily audit report
-- `5686b41` - 2026-12-18 05:31:23 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -65,7 +65,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- A 00_System/audits/daily/2026-12-18_audit-journalier-aos.md
+- A 00_System/audits/daily/2026-12-19_audit-journalier-aos.md
 
 ## Fichiers modifies
 
