@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 6a78fb2
+- Commit audite : aa7c9d0
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-25 06:18:19
+- Rapport genere le : 2026-12-25 15:14:25
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `6a78fb2` - 2026-12-24 15:07:48 +0000 - Audit - docs(aos): add daily audit report
+- `aa7c9d0` - 2026-12-25 06:18:19 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `6a78fb2` - 2026-12-24 15:07:48 +0000 - docs(aos): add daily audit report
+- `aa7c9d0` - 2026-12-25 06:18:19 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `6a78fb2` - 2026-12-24 15:07:48 +0000 - Audit - docs(aos): add daily audit report
+- `aa7c9d0` - 2026-12-25 06:18:19 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,11 +62,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- Aucun element detecte.
+- A 00_System/audits/daily/2026-12-25_audit-journalier-aos.md
 
 ## Fichiers modifies
 
-- M 00_System/audits/daily/2026-12-24_audit-journalier-aos.md
+- Aucun element detecte.
 
 ## Fiches permanentes impactees
 
