@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 0376be5
+- Commit audite : d79ef3b
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-27 05:55:12
+- Rapport genere le : 2026-12-27 14:49:25
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,8 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `0376be5` - 2026-12-26 14:27:48 +0000 - Audit - docs(aos): add daily audit report
-- `38db21e` - 2026-12-26 06:05:58 +0000 - Audit - docs(aos): add daily audit report
+- `d79ef3b` - 2026-12-27 05:55:12 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -44,17 +43,15 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `0376be5` - 2026-12-26 14:27:48 +0000 - docs(aos): add daily audit report
-- `38db21e` - 2026-12-26 06:05:58 +0000 - docs(aos): add daily audit report
+- `d79ef3b` - 2026-12-27 05:55:12 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `0376be5` - 2026-12-26 14:27:48 +0000 - Audit - docs(aos): add daily audit report
-- `38db21e` - 2026-12-26 06:05:58 +0000 - Audit - docs(aos): add daily audit report
+- `d79ef3b` - 2026-12-27 05:55:12 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
-- Nombre de commits analyses : 2
+- Nombre de commits analyses : 1
 - Methode fichiers : git diff-tree --no-commit-id --name-status -r <commit>
 - Base de comparaison : parent direct de chaque commit analyse.
 - Aggregation : union dedupliquee des fichiers retournes par chaque commit analyse.
@@ -65,11 +62,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- A 00_System/audits/daily/2026-12-26_audit-journalier-aos.md
+- A 00_System/audits/daily/2026-12-27_audit-journalier-aos.md
 
 ## Fichiers modifies
 
-- M 00_System/audits/daily/2026-12-26_audit-journalier-aos.md
+- Aucun element detecte.
 
 ## Fiches permanentes impactees
 
