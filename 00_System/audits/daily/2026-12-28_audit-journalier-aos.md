@@ -4,9 +4,9 @@
 
 - Decision d'audit : GO
 - Niveau de risque maximal : faible
-- Commit audite : 1e5536f
+- Commit audite : c7632b2
 - Periode auditee : Dernieres 24h ou fallback 10 commits recents
-- Rapport genere le : 2026-12-28 06:50:18
+- Rapport genere le : 2026-12-28 18:13:11
 - Alertes prioritaires Aion : 0
 - Alertes traitees ou attenuees : 0
 - Alertes totales detectees : 1
@@ -25,7 +25,7 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Commits analyses
 
-- `1e5536f` - 2026-12-27 14:49:25 +0000 - Audit - docs(aos): add daily audit report
+- `c7632b2` - 2026-12-28 06:50:18 +0000 - Audit - docs(aos): add daily audit report
 
 ## Classification des commits
 
@@ -43,11 +43,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ### Audit
 
-- `1e5536f` - 2026-12-27 14:49:25 +0000 - docs(aos): add daily audit report
+- `c7632b2` - 2026-12-28 06:50:18 +0000 - docs(aos): add daily audit report
 
 ## Commits ignorés pour audit connaissance
 
-- `1e5536f` - 2026-12-27 14:49:25 +0000 - Audit - docs(aos): add daily audit report
+- `c7632b2` - 2026-12-28 06:50:18 +0000 - Audit - docs(aos): add daily audit report
 
 ## Méthode d’analyse Git
 
@@ -62,11 +62,11 @@ Dernieres 24h ou fallback 10 commits recents
 
 ## Fichiers crees
 
-- Aucun element detecte.
+- A 00_System/audits/daily/2026-12-28_audit-journalier-aos.md
 
 ## Fichiers modifies
 
-- M 00_System/audits/daily/2026-12-27_audit-journalier-aos.md
+- Aucun element detecte.
 
 ## Fiches permanentes impactees
 
